@@ -1,0 +1,70 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+.mainn3{
+    height: 70vh;
+    width: 510px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border:1px solid gray;
+}
+
+.lefttt{
+ height: 70vh;
+width: 280px;
+padding: 15px;
+display: flex;
+flex-direction: column;
+color: rgb(99, 96, 96);
+
+}
+
+.righttt{
+    height: 70vh;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    color: whitesmoke;
+    background-color: rgb(134, 163, 110);
+    padding: 20px;
+}
+
+.nameee{
+    margin-top: 60px;
+    font-weight: 900;
+    font-size: 35px;
+}
+.profile_imageee{
+    margin-top: 10px;
+}
+
+.educationnn{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.contacttt{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.emailll{
+margin-top: 10px;
+    font-size: 18px;
+}
+
+.skillsss{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.summaryyy{
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.sociallinksss{
+    margin-top: 10px;
+    font-size: 18px;
+}

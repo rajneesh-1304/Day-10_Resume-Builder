@@ -1,0 +1,56 @@
+type User @table {
+  firstName: String!
+  lastName: String!
+  email: String!
+  createdAt: Timestamp!
+  headline: String
+  bio: String
+  profilePictureUrl: String
+  industry: String
+  publicProfile: Boolean
+}
+
+type Experience @table {
+  user: User!
+  jobTitle: String!
+  company: String!
+  startDate: Date!
+  endDate: Date
+  description: String
+  location: String
+}
+
+type Education @table {
+  user: User!
+  institution: String!
+  degree: String!
+  fieldOfStudy: String!
+  startDate: Date!
+  endDate: Date
+  grade: String
+  description: String
+}
+
+type Skill @table {
+  user: User!
+  name: String!
+  endorsementCount: Int
+}
+
+type JobPosting @table {
+  poster: User!
+  title: String!
+  company: String!
+  location: String!
+  description: String!
+  postedAt: Timestamp!
+  salaryRange: String
+  requirements: String
+  applicationDeadline: Date
+}
+
+type Connection @table(key: ["user1", "user2"]) {
+  user1: User!
+  user2: User!
+  connectedAt: Timestamp!
+}

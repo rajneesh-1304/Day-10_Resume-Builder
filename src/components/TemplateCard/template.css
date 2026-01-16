@@ -1,0 +1,69 @@
+.mainn{
+    height: 70vh;
+    width: 500px;
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    border:1px solid gray
+}
+
+.left{
+ height: 70vh;
+width: 250px;
+padding: 10px;
+display: flex;
+flex-direction: column;
+background-color: rgb(64, 140, 143);
+}
+
+.profile_image{
+    margin-top: 60px;
+    height: 300px;
+    
+}
+
+.contact{
+    width: 200px;
+    margin-top: 10px;
+}
+
+.summary{
+    width: 200px;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 280px;
+    height: 70vh;
+}
+
+.name{
+    font-weight: 900;
+    margin-top: 60px;
+    font-size: 23px;
+}
+
+.email{
+    color: rgb(83, 83, 83);
+    margin-top: 5px;
+}
+
+.education{
+margin-top:20px;
+margin-bottom: 2px;
+
+}
+
+.skills{
+    margin-top: 10px;
+}
+.socialLinks{
+    margin-top: 10px;
+}
+
+.summary{
+    margin-top: 20px;
+}

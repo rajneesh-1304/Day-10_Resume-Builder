@@ -1,0 +1,42 @@
+.template_container{
+    display:flex;
+    flex-direction: column;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.template{
+    margin-top: 20px;
+    display: flex;
+    gap: 40px;
+}
+
+.download_button{
+  padding: 0.5rem 1rem;
+  background-color: #e24040;
+  border: 2px solid gray;
+  color: white;
+  border-radius: 15px;
+}
+
+.single_template{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.header{
+    width: 4090px;
+    display: flex; 
+    padding: 10px;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 100;
+}
+.logout{
+    margin-right: 0;
+}
